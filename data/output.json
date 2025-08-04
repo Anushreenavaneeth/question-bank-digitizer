@@ -1,0 +1,49 @@
+{
+  "2 Marks": [
+    "Define system software.",
+    "What is the role of multithreading in an operating system?",
+    "Differentiate between paging and segmentation.",
+    "Define the Linux kernel",
+    "Mention two advantages of using Linux over Windows.",
+    "What is the purpose of shell variables? 2 1 CO",
+    "What is the role of the Bash shell in Linux? 2 1 CO",
+    "Differentiate between pipes and named pipes (FIFOs). 2 1 CO",
+    "What is the role of sockets in IPC over a network? 2 1 CO",
+    "Define the critical - section problem. 2 2 CO",
+    "Define Virtual Memory. 2 1 CO",
+    "What are the main objectives of an Operating System? 2 1 CO",
+    "What are interrupts, and why are they important? 2 1 CO",
+    "What is GNU movement? 2 1 CO",
+    "Difference between CLI and GUI operating System. 2 1 CO",
+    "Define the Linux kernel. 2 1 CO",
+    "Name any two classic synchronization problems. 2 1 CO",
+    "What is the purpose of socket address structure? 2 1 CO",
+    "What is inter-process communication (IPC)? 2 1 CO"
+  ],
+  "5 Marks": [
+    "Write short note on the components of operating systems.",
+    "Explain the different Multithreading models with examples.",
+    "Compare the organization of CLI OS and GUI OS.",
+    "Describe the Linux file system with examples.",
+    "5 2 CO",
+    "Explain the responsibilities of the Bourne Again Shell (bash). 5 2 CO",
+    "5 2 CO",
+    "5 2 CO",
+    "What is demand paging and how does it work? 5 2 CO",
+    "Explain the responsibilities of Bourne again Shell (bash). 5 2 CO",
+    "5 2 CO"
+  ],
+  "10 Marks": [
+    "",
+    "Elaborate on threading issues and multithreading models.",
+    "Explain the Linux architecture and its components in detail.",
+    "10",
+    "10",
+    "10",
+    "",
+    "a) Discuss the history and evolution of Linux, highlighting",
+    "a) Elaborate on the socket programming model, including",
+    "Explain the Linux architecture and its components in detail."
+  ],
+  "14 Marks": []
+}
